@@ -142,7 +142,7 @@ no quality rule yet.
 # Limitations and potential enhancements
 
 - Support of annotations    
-- Support of Dojo 1.8, 2.0 and above    
+- Support of Dojo 1.8, 2.0 and above for Ajax call with request.get and request.post.
 - Support of dojo.io for other transports (such as hidden IFrames)    
 - Support of Templating     
 
