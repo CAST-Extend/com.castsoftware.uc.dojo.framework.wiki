@@ -43,8 +43,8 @@ This extension is compatible with following versions of JBoss RESTEasy :
 | v4.0  | 2018 |  ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/error.png) | dojo.xhrGet removed ? |
 | v3.0  | 2018 |  ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/error.png) | dojo.xhrGet removed ? |
 | v2.0  | 2018 |  ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/error.png) | dojo.xhrGet removed ? | 
-| v1.8 to 1.14  | 20xx to 2018 |  ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | dojo.xhrGet deprecated |
-| v1.0 to 1.7  | 2009 to 20xx |  ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) |           |
+| v1.8.0 to 1.14.0  | 2012 to 2018 |  ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | dojo.xhrGet deprecated |
+| v1.0.0 to 1.7.5  | 2007 to 2013 |  ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) |           |
 
 
 <a name="aipcompatibility"></a>
@@ -106,10 +106,10 @@ no custom object, but this extension creates resource service objects (belonging
 
 | ID          | icon     | Standard object type               |  Comment              | 
 | ------------|:--------:|:-----------------------------------|:----------------------|
-| 1020113     |          |HTML5 Get XMLHttpRequest service    | dojo.xhrGet           |
-| 1020115     |          |HTML5 Post XMLHttpRequest service   | dojo.xhrPost          |
-| 1020114     |          |HTML5 Update XMLHttpRequest service | dojo.xhrPut           |
-| 1020116     |          |HTML5 Delete XMLHttpRequest service | dojo.xhrPost          |
+| 1020113     | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.dojo.framework/master/CAST_HTML5_GetXMLHttpRequestService.ICO" width="32" height="32">        |HTML5 Get XMLHttpRequest service    | dojo.xhrGet           |
+| 1020115     | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.dojo.framework/master/CAST_HTML5_PostXMLHttpRequestService.ICO" width="32" height="32">         |HTML5 Post XMLHttpRequest service   | dojo.xhrPost          |
+| 1020114     | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.dojo.framework/master/CAST_HTML5_UpdateXMLHttpRequestService.ICO" width="32" height="32">         |HTML5 Update XMLHttpRequest service | dojo.xhrPut           |
+| 1020116     | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.dojo.framework/master/CAST_HTML5_DeleteXMLHttpRequestService.ICO" width="32" height="32">         |HTML5 Delete XMLHttpRequest service | dojo.xhrPost          |
 
 ## List of links created
 | link type       | Caller type     | Callee type     | Comment                                                         | 
