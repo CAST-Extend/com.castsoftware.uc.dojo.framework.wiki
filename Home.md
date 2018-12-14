@@ -64,7 +64,7 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 <a name="configuration"></a>
 # Configuration instructions
 
-Once registered, this extension is integrated to the normal process of a JEE analysis.
+Once registered, this extension is integrated to the normal process of an HTML5/Javascript analysis.
 
 
 * Edit Dashboard Service
@@ -114,7 +114,7 @@ no custom object, but this extension creates resource service objects (belonging
 ## List of links created
 | link type       | Caller type     | Callee type     | Comment                                                         | 
 | ----------------|:----------------|:----------------|:----------------------------------------------------------------|
-| calllink        |                 |                 |                                                                 |
+| calllink        |  Javascript xxx   |  HTML5 CRUD XMLHttpRequest service    |                                         |
 
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten
@@ -144,6 +144,7 @@ no quality rule yet.
 - Support of annotations    
 - Support of Dojo 1.8, 2.0 and above    
 - Support of dojo.io for other transports (such as hidden IFrames)    
+- Support of Templating     
 
 <a name="releasenotes"></a>
 # Extension versions Release Notes
