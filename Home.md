@@ -43,7 +43,7 @@ This extension is compatible with following versions of JBoss RESTEasy :
 | v4.0  | 2018 |  ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/error.png) | dojo.xhrGet removed ? |
 | v3.0  | 2018 |  ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/error.png) | dojo.xhrGet removed ? |
 | v2.0  | 2018 |  ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/error.png) | dojo.xhrGet removed ? | 
-| v1.8.0 to 1.14.0  | 2012 to 2018 |  ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | dojo.xhrGet deprecated |
+| v1.8.0 to 1.14.0  | 2012 to 2018 |  ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | dojo.xhrGet deprecated but still used|
 | v1.0.0 to 1.7.5  | 2007 to 2013 |  ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) |           |
 
 
