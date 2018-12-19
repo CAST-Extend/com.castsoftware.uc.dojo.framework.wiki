@@ -6,7 +6,7 @@ The extension is published under GNU LGPL v3 open source license
 # Table of content
 - [Introduction](#introduction)
 - [In what situation should you install this extension?](#situation)
-- [REASTEasy versions compatibility](#compatibility)
+- [Dojo versions compatibility](#compatibility)
 - [CAST AIP versions compatibility](#aipcompatibility)
 - [Supported DBMS servers](#supporteddbms)
 - [Configuration instructions](#configuration)
@@ -34,9 +34,9 @@ When your web application makes usage of Dojo Toolkit Javascript framework. This
 
 
 <a name="compatibility"></a>
-# RESTEasy versions compatibility
+# Dojo versions compatibility
 
-This extension is compatible with following versions of JBoss RESTEasy :
+This extension is compatible with following versions of Dojo :
 
 | Dojo version | Date | Supported | Comment                                                                         |
 |:------------:|:----:|:---------:|:--------------------------------------------------------------------------------|
